@@ -11,14 +11,14 @@
             "id": "f771b727cc82b9fe",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "markdown",
               "state": {
-                "aFile": "12 - DevOps/Hypervisor.md",
-                "bFile": "12 - DevOps/Hypervisor.md",
-                "aRef": ""
+                "file": "00 - info stack.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "diff",
-              "title": "Diff: Hypervisor"
+              "icon": "lucide-file",
+              "title": "00 - info stack"
             }
           }
         ]
@@ -152,6 +152,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "05 - Common IT knowledge/Databases/Distributed Data/Data Partitioning/Rebalancing Partitions.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -166,6 +167,7 @@
             "state": {
               "type": "localgraph",
               "state": {
+                "file": "00 - info stack.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -234,6 +236,9 @@
   },
   "active": "f771b727cc82b9fe",
   "lastOpenFiles": [
+    "05 - Common IT knowledge/Databases/Transactions/Atomic Conditional Mutation.md",
+    "05 - Common IT knowledge/Databases/Transactions/ACID.md",
+    "05 - Common IT knowledge/Databases/Transactions/MVCC.md",
     "05 - Common IT knowledge/Databases/Distributed Data/Data Partitioning/Rebalancing Partitions.md",
     "05 - Common IT knowledge/Databases/Distributed Data/Linearizability.md",
     "05 - Common IT knowledge/Databases/Distributed Data/Version Vectors and Concurrent Write Resolution.md",
@@ -258,9 +263,6 @@
     "04 - Security/Keycloak.md",
     "04 - Security/SSE.md",
     "04 - Security/SAML.md",
-    "04 - Security/POLP.md",
-    "04 - Security/OIDC.md",
-    "04 - Security/Least privilege principle.md",
     "12 - DevOps/IaC",
     "05 - Common IT knowledge/Databases/Distributed Data/Data Partitioning",
     "Untitled.txt",

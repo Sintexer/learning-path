@@ -17,12 +17,12 @@ A set of four guarantees that traditional [[RDBMS|relational databases]] (and so
 
 ## Isolation Levels & Anomalies
 
-| Isolation Level | Dirty Read | Non-Repeatable Read | Phantom Read | [[Write Skew]] |
-| :--- | :--- | :--- | :--- | :--- |
-| **Read Uncommitted** | Possible | Possible | Possible | Possible |
-| **Read Committed** *(PostgreSQL default)* | Prevented | Possible | Possible | Possible |
-| **Repeatable Read / [[Snapshot Isolation]]** *(MySQL default)* | Prevented | Prevented | Prevented in PG MVCC | Possible |
-| **Serializable** | Prevented | Prevented | Prevented | Prevented |
+| Isolation Level                                                | Dirty Read | Non-Repeatable Read | Phantom Read         | [[Write Skew]] |
+| :------------------------------------------------------------- | :--------- | :------------------ | :------------------- | :------------- |
+| **Read Uncommitted**                                           | Possible   | Possible            | Possible             | Possible       |
+| **Read Committed** *(PostgreSQL default)*                      | Prevented  | Possible            | Possible             | Possible       |
+| **Repeatable Read / [[Snapshot Isolation]]** *(MySQL default)* | Prevented  | Prevented           | Prevented in PG MVCC | Possible       |
+| **Serializable**                                               | Prevented  | Prevented           | Prevented            | Prevented      |
 
 > [!warning] Failure modes & trade-offs
 > - **"ACID" is marketing unless you check the isolation level:** PostgreSQL's default `Read Committed` still allows lost updates and [[Write Skew]]. Even `Repeatable Read` ([[Snapshot Isolation]]) allows [[Write Skew]] unless you use `SELECT ... FOR UPDATE` ([[Pessimistic Locking]]) or `SERIALIZABLE` (SSI).

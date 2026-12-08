@@ -3,6 +3,15 @@
 >
 > Extracted notes: [[Ansible]], [[Terraform]], [[Ansible vs Terraform]].
 
+## Tier 0 - Learn serivces from the inside
+
+- [ ] Understand the system design of flight tickets service (booking, searching flights)
+- [ ] Hotel Booking system/airbnb
+- [ ] Video Streaming service
+- [ ] Social media
+- [ ] Messenger
+- [ ] Tweeter
+
 ## Tier 1 — Distributed Execution & Workflow Primitives (Immediate)
 
 Core building blocks behind durable orchestrators ([[Saga]], [[Temporal]], [[Outbox Pattern]], [[Reconciliation]]):
