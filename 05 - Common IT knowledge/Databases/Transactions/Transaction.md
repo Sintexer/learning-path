@@ -8,6 +8,19 @@ In the early days of business data processing, a write to the database typically
 
 A transaction needn’t necessarily have [[ACID]] properties. Transaction processing just means allowing clients to make low-latency reads and writes ([[OLTP]]) — as opposed to batch processing jobs, which only run periodically (for example, once per day).
 
+## Serial Execution
+
+Serial execution means all transactions are executed in a serial way - DB executes one transactions at a time, and at the end each transaction was executed sequentially. No concurrency, hence no conflicts, race conditions, skews and other [[Transaction Anomalies]]. The order of execution still might affect the final outcome.
+
+- READ: observe the database
+- DECIDE: compute / check a condition
+- WRITE: act on the decision
+
+The write is only correct _if what was read is still true when the write commits_. Call what was read the **premise** of the write.
+
+- Serial execution makes this automatic: nobody else can change the database between your read and your write.
+- Concurrency breaks it: someone else's write can invalidate the premise in between.
+
 ## Single-Node vs. Distributed Transactions
 
 - **Single-node transactions:** Enforced locally by one [[DBMS]] using a [[WAL]], [[MVCC]], and [[Database Lock|locks]]. Fast, well-understood, and cheap when kept short.

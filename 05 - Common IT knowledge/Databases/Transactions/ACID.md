@@ -17,6 +17,8 @@ A set of four guarantees that traditional [[RDBMS|relational databases]] (and so
 
 ## Isolation Levels & Anomalies
 
+[[Isolation Levels]] basically state what part of [[Transaction Anomalies]] is solved.
+
 | Isolation Level                                                | Dirty Read | Non-Repeatable Read | Phantom Read         | [[Write Skew]] |
 | :------------------------------------------------------------- | :--------- | :------------------ | :------------------- | :------------- |
 | **Read Uncommitted**                                           | Possible   | Possible            | Possible             | Possible       |

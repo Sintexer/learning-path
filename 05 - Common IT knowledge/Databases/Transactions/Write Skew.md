@@ -1,0 +1,3 @@
+**Write skew:** two transactions read overlapping data, then each writes a _different_ object, and the writes together violate a condition each transaction checked. It's a lost update generalized: the stale premise sits on rows other than the one you write, so write-set checks can't see it.
+
+**Example**: doctors talbe, each hold a boolean on_call. Invariant - at least1 doctor must be on call. Case: two concurrent transactions first check the on_call count, then update separate objects. **Fix:** explicit lock, or serialization

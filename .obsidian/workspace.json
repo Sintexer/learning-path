@@ -13,15 +13,44 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00 - info stack.md",
+                "file": "05 - Common IT knowledge/Databases/Transactions/Transaction.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00 - info stack"
+              "title": "Transaction"
+            }
+          },
+          {
+            "id": "0e3000d705591024",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "05 - Common IT knowledge/Databases/Transactions/Transaction.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Transaction"
+            }
+          },
+          {
+            "id": "5cddb9da5e943bd9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "05 - Common IT knowledge/Databases/Transactions/Isolation Levels.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Isolation Levels"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -167,9 +196,9 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "00 - info stack.md",
+                "file": "05 - Common IT knowledge/Databases/Transactions/Isolation Levels.md",
                 "options": {
-                  "collapse-filter": true,
+                  "collapse-filter": false,
                   "search": "",
                   "localJumps": 1,
                   "localBacklinks": true,
@@ -190,7 +219,7 @@
                   "repelStrength": 10,
                   "linkStrength": 1,
                   "linkDistance": 250,
-                  "scale": 0.6599430498367304,
+                  "scale": 0.8744254352802718,
                   "close": true
                 }
               },
@@ -234,35 +263,35 @@
       "flashcards-obsidian:Update Anki from current note": false
     }
   },
-  "active": "f771b727cc82b9fe",
+  "active": "5cddb9da5e943bd9",
   "lastOpenFiles": [
-    "05 - Common IT knowledge/Databases/Transactions/Atomic Conditional Mutation.md",
     "05 - Common IT knowledge/Databases/Transactions/ACID.md",
+    "05 - Common IT knowledge/Databases/Transactions/Transaction Anomalies.md",
+    "05 - Common IT knowledge/Databases/Transactions/Dirty Write.md",
+    "05 - Common IT knowledge/Databases/Transactions/Isolation Levels.md",
+    "05 - Common IT knowledge/Databases/Transactions/Read Skew.md",
+    "05 - Common IT knowledge/Databases/Transactions/Transaction.md",
+    "05 - Common IT knowledge/Databases/Transactions/Snapshot Isolation.md",
+    "05 - Common IT knowledge/Databases/Transactions/Phantoms.md",
+    "05 - Common IT knowledge/Databases/Transactions/Predicate Locks.md",
+    "05 - Common IT knowledge/Databases/Transactions/Write Skew.md",
+    "05 - Common IT knowledge/Databases/Transactions/Lost Update.md",
+    "05 - Common IT knowledge/Databases/Transactions/Atomic Updates.md",
+    "05 - Common IT knowledge/Patterns/Optimistic Concurrency Control.md",
+    "05 - Common IT knowledge/Databases/Transactions/Dirty Read.md",
+    "05 - Common IT knowledge/Databases/Transactions/OLTP and OLAP.md",
+    "05 - Common IT knowledge/Databases/Transactions/OLTP.md",
+    "05 - Common IT knowledge/Databases/Transactions/OLAP.md",
     "05 - Common IT knowledge/Databases/Transactions/MVCC.md",
+    "05 - Common IT knowledge/Databases/Transactions/Atomic Conditional Mutation.md",
+    "00 - info stack.md",
     "05 - Common IT knowledge/Databases/Distributed Data/Data Partitioning/Rebalancing Partitions.md",
     "05 - Common IT knowledge/Databases/Distributed Data/Linearizability.md",
     "05 - Common IT knowledge/Databases/Distributed Data/Version Vectors and Concurrent Write Resolution.md",
     "05 - Common IT knowledge/Databases/Distributed Data/Data Partitioning/Partitioning Hot Spots and Skew.md",
     "05 - Common IT knowledge/Databases/Distributed Data/Data Partitioning/Hash Partitioning.md",
     "05 - Common IT knowledge/Databases/Distributed Data/Data Partitioning/Key-Range Partitioning.md",
-    "05 - Common IT knowledge/Databases/Distributed Data/Data Partitioning/Data partitioning.md",
-    "05 - Common IT knowledge/Databases/Distributed Data/Data Partitioning/Partitioning and Secondary Indexes.md",
-    "00 - Learning Workflow.md",
-    "12 - DevOps/🗂️ 12 - DevOps.md",
-    "06 - Architecture/🗂️ 06 - Architecture.md",
-    "05 - Common IT knowledge/🗂️ 05 - Common IT knowledge.md",
-    "02 - Java/Concurrency/Safe Publication and Thread-Safe Design.md",
-    "02 - Java/Concurrency/Executors and Task Execution.md",
-    "02 - Java/Concurrency/Concurrent Collections and Synchronizers.md",
-    "02 - Java/Concurrency/Concurrency Performance and Scalability.md",
     "02 - Java/Concurrency",
-    "12 - DevOps/IaC/Ansible vs Terraform.md",
-    "12 - DevOps/IaC/Terraform.md",
-    "12 - DevOps/IaC/Ansible.md",
-    "05 - Common IT knowledge/Patterns/Microservices Patterns/Idempotency Key.md",
-    "04 - Security/Keycloak.md",
-    "04 - Security/SSE.md",
-    "04 - Security/SAML.md",
     "12 - DevOps/IaC",
     "05 - Common IT knowledge/Databases/Distributed Data/Data Partitioning",
     "Untitled.txt",
